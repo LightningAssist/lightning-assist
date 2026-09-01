@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Account, billing or private support
+    url: https://www.lightning-assist.com/contact-us
+    about: Anything involving your account, payments or private data — handled privately, not in public issues.
+  - name: Live chat & help center
+    url: https://www.lightning-assist.com
+    about: Quick questions — the in-app / website chat usually answers fastest.

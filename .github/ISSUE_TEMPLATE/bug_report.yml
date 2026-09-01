@@ -1,0 +1,57 @@
+name: Bug report
+description: Something in Lightning Assist doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! The fields below map directly to how we debug — the more of
+        them you fill, the faster the fix. **Never paste passwords, license keys or snippet
+        contents you consider private.** Account/billing issues: support@lightning-assist.com.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings → About (e.g. 2.6.0).
+      placeholder: "2.6.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux (X11)
+        - Linux (Wayland)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: layout
+    attributes:
+      label: Keyboard layout & language
+      description: e.g. "German (de)", "US + Russian", "Portuguese (pt)". Expansion bugs are very often layout-specific — this field matters.
+      placeholder: "US"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, what happened instead? Which app were you typing in (browser, Word, terminal…)?
+      placeholder: |
+        1. Typed `;sig` in Gmail (Chrome)
+        2. Expected my signature to expand
+        3. Nothing happened / wrong text appeared
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log excerpt (optional but golden)
+      description: |
+        Windows: `%APPDATA%\Lightning Assist\logs\main.log` · macOS: `~/Library/Logs/Lightning Assist/main.log` · Linux: `~/.config/Lightning Assist/logs/main.log`
+        Paste the last ~30 lines from around when the bug happened.
+      render: text
