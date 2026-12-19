@@ -29,7 +29,6 @@ Confirm your email to lift the initial limit of 20 saved snippets on any plan.
 - **Pro** ($5.99/month or $59.99/year) activates your whole library and adds suggestions as you type,
   Lightning Recall and team sharing. AI and voice typing use credits. Pro includes credits each month.
 
-These terms apply to new accounts starting November 30, 2026.
 [Compare plans and prices](https://www.lightning-assist.com/pricing).
 
 ## What makes it different
